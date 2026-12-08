@@ -9,7 +9,6 @@ summary: "Expand vVols datastore storage from the vCenter object view by using O
 :imagesdir: ../media/
 
 [.lead]
-
 When you right-click the datastore object in the vCenter object view, the plug-in section shows the supported actions for ONTAP tools for VMware vSphere. The available actions depend on the datastore type and the current user privileges.
 
 [NOTE]

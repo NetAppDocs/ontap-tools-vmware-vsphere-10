@@ -9,7 +9,6 @@ summary: "Compare ONTAP tools for VMware vSphere 9 and 10 features to decide whe
 :imagesdir: ../media/
 
 [.lead]
-
 Learn why migrating from ONTAP tools for VMware vSphere 9 to ONTAP tools for VMware vSphere 10.2 or later may be the right choice for your environment.
 
 [NOTE]
